@@ -1,4 +1,4 @@
 # robotstxt.org/
 User-agent: *
 Disallow:
-Sitemap: http://buoyexplorer.com/sitemap.xml
+Sitemap: https://buoyexplorer.com/sitemap.xml
